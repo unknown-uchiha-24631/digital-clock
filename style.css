@@ -1,0 +1,25 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+body {
+    background: url('./download.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Lora", serif;
+    overflow: hidden;
+  font-family: "Lora", "serif",
+}
+
+div {
+    background:  rgb(191, 191, 221,0.2);
+    color: beige;
+    padding: 20px 50px;
+    font-size: 40px;
+    text-align:center;
+    border: 1px solid rgb(23, 9, 78);
+    border-radius: 15px;
+}
